@@ -1,6 +1,6 @@
 # Lumagate
 
-Lumagate builds tools for IT teams managing Microsoft 365 and Azure environments.
+Lumagate builds solutions to solve customer problems.
 
 Source code in this organization is proprietary. See [LICENSE](../LICENSE) for terms.
 
